@@ -5,13 +5,177 @@
     <link>https://shamylmansoor.com/blog</link>
     <description>Updates, thoughts, and announcements from Shamyl Bin Mansoor - Co-founder &amp;amp; CTO @ LearnOBots</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:05:33 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:05:04 GMT</lastBuildDate>
     <atom:link href="https://shamylmansoor.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://shamylmansoor.com/favicon.svg</url>
       <title>Shamyl Bin Mansoor - Blog</title>
       <link>https://shamylmansoor.com/blog</link>
     </image>
+    <item>
+      <title>Gemini Robotics 2.5 in a Mercedes Factory: What 96% Success on the Assembly Line Actually Means</title>
+      <link>https://shamylmansoor.com/blog/gemini-robotics-2-5-mercedes-benz-factory-vla-models</link>
+      <guid isPermaLink="true">https://shamylmansoor.com/blog/gemini-robotics-2-5-mercedes-benz-factory-vla-models</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Google DeepMind&apos;s Gemini Robotics 2.5 vision-language-action model achieved 96% success sorting parts on live Mercedes-Benz assembly lines. Here is what the pilot actually tested, what VLA models do, and what it means for robotics builders, educators, and emerging-market manufacturers.</description>
+      <content:encoded><![CDATA[<p>Google DeepMind&#39;s Gemini Robotics 2.5, released on November 10, 2026, is a vision-language-action model that processes what a robot sees, understands instructions in natural language, and translates both into coordinated physical movements. In a pilot test on active Mercedes-Benz production lines in Kecskemét, Hungary, and Sindelfingen, Germany, Apptronik&#39;s Apollo 2 humanoid robot used the model to sort metal parts into kitting trays — the exact sequence needed for each vehicle on the assembly line — with a reported 96% success rate. The result is being framed as evidence that AI foundation models are ready for real factory work. The reality is more nuanced, and more interesting.</p>
+<h2>In Brief</h2>
+<ul>
+<li>Gemini Robotics 2.5 is a vision-language-action (VLA) model that combines visual perception, language understanding, and robot control in a single neural network</li>
+<li>On live Mercedes-Benz production lines in Hungary and Germany, Apptronik&#39;s Apollo 2 humanoid sorted metal parts with a 96% success rate, according to Google DeepMind</li>
+<li>Google DeepMind says the model performs 30–100% better than its own previous baselines depending on task type, and completes tasks 20–30% faster</li>
+<li>The model was tested on more than 200 tasks total, including serving food with tongs and pipetting liquids, and works with different robot platforms</li>
+<li>Gemini 4 Argon, Google&#39;s frontier language model, was used as a simulation engine to generate thousands of training runs from real camera scenes</li>
+<li>Google DeepMind released ASIMOV-Jailbreak, an open-source safety benchmark with hundreds of prompts designed to trick robotics models into unsafe actions</li>
+<li>The model is being rolled out to partners including Agility Robotics, Apptronik, and Mercedes-Benz</li>
+</ul>
+<h2>What Is a Vision-Language-Action Model?</h2>
+<p>To understand why Gemini Robotics 2.5 matters, it helps to understand the category it belongs to. A vision-language-action model is a single neural network that does three things simultaneously: it processes visual input from cameras, understands natural language instructions, and outputs the motor commands that drive a robot&#39;s joints and grippers.</p>
+<p>Older robotics pipelines typically separated these functions. A perception model would identify objects in a scene. A planning module would calculate a trajectory. A controller would execute the movement. Each component was trained separately, and the interfaces between them were hand-engineered. This modular approach works, but it is brittle — small errors in perception propagate through the pipeline, and the system cannot easily adapt to unfamiliar objects or layouts.</p>
+<p>A VLA model collapses these layers into one. The model receives an image and a language instruction (&quot;pick up the metal bracket and place it in slot three&quot;), and it directly outputs the joint angles or end-effector positions needed to complete the task. There is no separate perception-planning-control pipeline. The model learns the mapping from pixels and words to actions through training on demonstration data and simulation.</p>
+<p>This is the same architectural shift that has driven progress in language models — replacing hand-engineered pipelines with end-to-end learned systems. The difference is that robotics adds the physical world, with all its friction, noise, and unpredictability. For a deeper analysis of how this shift is reshaping robotics development, see our coverage of <a href="/blog/openai-robotics-team-reorganization-general-models-vs-specialized-robotics/">OpenAI&#39;s robotics team reorganization and the debate over general-purpose versus specialized robotics models</a>.</p>
+<h2>What the Mercedes-Benz Pilot Actually Tested</h2>
+<p>According to <a href="https://the-decoder.com/google-deepminds-gemini-robotics-2-5-scores-96-percent-sorting-metal-parts-in-a-mercedes-benz-assembly-pilot/">The Decoder</a>, the pilot took place on active Mercedes-Benz production lines in Kecskemét, Hungary, and Sindelfingen, Germany. The task was kitting — a common manufacturing operation where parts are sorted from bulk bins into trays in the specific order needed for each vehicle on the assembly line.</p>
+<p>Apptronik&#39;s <a href="https://www.therobotreport.com/apptronik-unveils-apollo-2-flagship-data-collection-training-facility/">Apollo 2</a> humanoid robot, which has a five-fingered hand with 22 degrees of freedom, performed the sorting. Two AI models worked in tandem: Gemini Robotics ER monitored the workflow at a higher level, while Gemini Robotics 2.5 controlled the robot&#39;s hands and arms for the actual manipulation.</p>
+<p>Google DeepMind reports a 96% success rate for this specific pilot. Apptronik CEO Jeff Cardenas stated that the models improved significantly within a few weeks of post-training and successfully transitioned to Mercedes production with minimal performance loss — meaning the model&#39;s competence in simulation or lab settings largely carried over to the factory floor.</p>
+<p>This is a meaningful claim. Sim-to-real transfer — the gap between how a robot performs in a controlled training environment versus a messy real-world one — is one of the hardest problems in robotics. If the performance loss was genuinely minimal, that is worth paying attention to. But it is important to note that the 96% figure comes from Google DeepMind&#39;s own reporting, not from an independent audit, and kitting is a structured task in a controlled industrial environment — not an open-ended manipulation challenge.</p>
+<h2>How Gemini 4 Argon Generates Training Data</h2>
+<p>One of the more technically interesting aspects of Gemini Robotics 2.5 is how it was trained. Google DeepMind used its frontier language model, Gemini 4 Argon, as a simulation engine. According to the <a href="https://developers.googleblog.com/gemini-4-argon-for-robotics">Google Developers Blog</a>, Argon can take a real camera scene and generate thousands of simulated training runs from it, creating a digital twin of the environment. These simulated runs, combined with real-world demonstration data, help the robot generalize to new objects and scenes more quickly.</p>
+<p>Argon can also analyze video recordings of robot failures, derive hypotheses about what went wrong, and test potential fixes in simulation before deploying them on the physical robot. This is effectively an automated debugging loop for robotics — one that resembles the &quot;agentic robotics&quot; framework described by UC Berkeley&#39;s Ken Goldberg and NVIDIA&#39;s Spencer Huang at <a href="/blog/agentic-robotics-ai-agents-program-robots-simulation-berkeley-nvidia/">CoRL 2026</a>, where AI agents generate, test, and refine robot-control programs in simulation.</p>
+<p>The broader significance is that simulation is becoming the primary training ground for robotics foundation models. Real-world demonstration data is expensive and slow to collect — Apptronik built a 90,000-square-foot facility in Austin, Texas, specifically for this purpose. If language models can generate realistic simulated training data at scale, the data bottleneck that has constrained robotics for years may be loosening.</p>
+<h2>The ASIMOV-Jailbreak Safety Benchmark</h2>
+<p>Alongside Gemini Robotics 2.5, Google DeepMind released ASIMOV-Jailbreak, an open-source safety benchmark containing hundreds of prompts designed to trick robotics models into performing dangerous actions. The prompts are embedded in dozens of simulated scenes and test whether a VLA model can be manipulated into ignoring safety constraints.</p>
+<p>According to Google DeepMind, Gemini 4 Argon achieves a jailbreak resistance of 99.5% on this benchmark, compared to 82% for its predecessor, Gemini Robotics ER 2. The benchmark is publicly available, which is a positive step — safety evaluation in robotics has lagged behind capability evaluation, and open benchmarks allow independent researchers to test claims.</p>
+<p>This matters because VLA models inherit the vulnerabilities of language models. A model that follows natural language instructions can potentially be instructed to do harmful things through adversarial prompts, social engineering, or ambiguous commands. When the output is not text but physical action, the stakes are higher. For a broader look at robotics security concerns, see our analysis of <a href="/blog/humanoid-robot-security-vulnerabilities-unitree-g1-edu-ble-root-rce/">humanoid robot security vulnerabilities in the Unitree G1 EDU</a>.</p>
+<p>Google DeepMind also reports that Gemini Robotics 2.5 uses real-time control to avoid physical hazards during task execution. In the company&#39;s own evaluations, safe task completion improved by 33% near obstacles and 43% near people. These are self-reported figures and should be treated as company claims rather than verified results until independent testing is available.</p>
+<h2>What This Means for Manufacturing and Product Teams</h2>
+<p>The Mercedes-Benz pilot is one of several recent signals that humanoid robots are moving from demonstration to deployment in industrial settings. Boston Dynamics has opened a <a href="/blog/boston-dynamics-atlas-rmac-hyundai-metaplant-humanoid-manufacturing/">Robotics Metaplant Application Center at Hyundai&#39;s Georgia factory</a> to train Atlas robots for manufacturing tasks. XPENG has commissioned an <a href="/blog/xpeng-iron-humanoid-robot-production-line-manufacturing/">automated production line for its IRON humanoid robot</a>. Figure&#39;s <a href="/blog/figure-helix-2-5-zero-shot-humanoid-robot-home-generalization/">Helix 2.5</a> has demonstrated zero-shot generalization in 30 unseen homes.</p>
+<p>The difference with Gemini Robotics 2.5 is that it is a general-purpose model designed to work across different robot platforms — not just one company&#39;s hardware. Google DeepMind says the model has been tested on Apptronik&#39;s Apollo 2 with its dexterous five-fingered hand, and on the Franka Duo platform with standard two-finger parallel grippers. This platform-agnostic approach is significant because it suggests that VLA models could become a shared intelligence layer across the fragmented robotics hardware ecosystem.</p>
+<p>For product teams, this raises a strategic question: if a single model can control different robots, does the competitive advantage shift from hardware to software? The answer is likely both — as the <a href="/blog/coprod-robotics-integration-hell-modular-hardware-stack/">coprod funding round</a> demonstrated, hardware integration remains a major bottleneck. But the software layer is where the fastest progress is happening.</p>
+<h2>What This Means for Education and Emerging Markets</h2>
+<p>For STEAM educators and robotics programs, the implications of VLA models are practical rather than speculative. If foundation models can reduce the amount of task-specific programming and training data needed to make a robot useful, the barrier to deploying robotics in educational and small-scale industrial settings drops. A school in Islamabad that wants to teach robotics does not need to solve the full perception-planning-control stack from scratch — it can potentially build on pre-trained models and focus on application-level problems.</p>
+<p>This connects directly to the work of building scalable educational robotics platforms, where the goal is not to train students to build robots from first principles but to help them understand how intelligent systems work and how to apply them. The same logic applies to small manufacturers in Pakistan and other emerging markets, where labor costs are lower but automation can improve quality and consistency for export-grade production.</p>
+<p>Google DeepMind&#39;s partnership with Mercedes-Benz also offers a model for how technology transfer can work: a frontier AI lab provides the model, a robotics company provides the hardware, and an industrial partner provides the real-world environment and use case. This three-party structure is one that universities, government labs, and private companies in developing economies could replicate at smaller scale.</p>
+<h2>Why This Matters</h2>
+<p>The 96% success rate on a live assembly line is a data point, not a verdict. Kitting is a structured task. The pilot involved a specific robot on specific lines with specific parts. The success rate was reported by the company that built the model, not by an independent evaluator. And 96% means 4% of attempts failed — a rate that would need to come down significantly before unsupervised deployment is realistic.</p>
+<p>But the trajectory matters. Google DeepMind&#39;s own data shows a 30–100% improvement over previous baselines and 20–30% faster task completion. The use of a frontier language model as a simulation engine for generating training data is a genuinely novel approach. The release of an open safety benchmark is a positive signal for the field. And the fact that a general-purpose VLA model — not a task-specific system — achieved this result on real production lines suggests that the pretrain-then-finetune paradigm that transformed language and image AI is now reaching physical robotics.</p>
+<p>For builders, educators, and technology teams watching this space, the practical implication is clear: robotics foundation models are no longer a research curiosity. They are being deployed on factory floors, and the gap between lab results and industrial reality is closing. The question is not whether they will be good enough for broad deployment, but how soon — and who will have access to them.</p>
+<h2>What to Watch Next</h2>
+<ul>
+<li><strong>Independent benchmarks.</strong> ASIMOV-Jailbreak is open source, which means independent researchers can test Gemini Robotics 2.5&#39;s safety claims. Watch for published results.</li>
+<li><strong>Mercedes-Benz deployment scale.</strong> A pilot on two lines is not a fleet deployment. Watch for whether Mercedes-Benz expands to additional lines and whether the success rate holds at larger scale.</li>
+<li><strong>Model availability.</strong> Google DeepMind is rolling out to partners (Agility, Apptronik, Mercedes-Benz) but has not announced general API access. If and when it does, the dynamics change — see our analysis of <a href="/blog/physical-intelligence-api-robotics-foundation-model-fine-tuning/">Physical Intelligence&#39;s Pi API</a> for what a commercial robotics API looks like.</li>
+<li><strong>Cost trajectory.</strong> Apollo 2 and similar humanoid robots remain expensive. VLA models reduce the software barrier, but hardware cost remains the gating factor for broad adoption. The <a href="/blog/goldman-sachs-humanoid-robot-forecast-2035-market-analysis/">Goldman Sachs forecast of 6.5 million humanoid robots by 2035</a> depends on both sides of this equation improving simultaneously.</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li>The Decoder, &quot;Google DeepMind&#39;s Gemini Robotics 2.5 scores 96 percent sorting metal parts in a Mercedes-Benz assembly pilot,&quot; November 10, 2026 — <a href="https://the-decoder.com/google-deepminds-gemini-robotics-2-5-scores-96-percent-sorting-metal-parts-in-a-mercedes-benz-assembly-pilot/">https://the-decoder.com/google-deepminds-gemini-robotics-2-5-scores-96-percent-sorting-metal-parts-in-a-mercedes-benz-assembly-pilot/</a></li>
+<li>Google Developers Blog, &quot;Gemini 4 Argon for Robotics,&quot; October 13, 2026 — <a href="https://developers.googleblog.com/gemini-4-argon-for-robotics">https://developers.googleblog.com/gemini-4-argon-for-robotics</a></li>
+<li>The Robot Report, &quot;Apptronik unveils Apollo 2 and a flagship data collection and training facility,&quot; July 1, 2026 — <a href="https://www.therobotreport.com/apptronik-unveils-apollo-2-flagship-data-collection-training-facility/">https://www.therobotreport.com/apptronik-unveils-apollo-2-flagship-data-collection-training-facility/</a></li>
+</ul>
+]]></content:encoded>
+      <category>robotics</category>
+    <category>AI</category>
+    <category>Google DeepMind</category>
+    <category>humanoid-robot</category>
+    <category>manufacturing</category>
+    <category>VLA</category>
+    </item>
+    <item>
+      <title>Language Models Can Rewrite Their Own Weights: A First Look at Self-Rewriting</title>
+      <link>https://shamylmansoor.com/blog/language-models-rewrite-own-weights-self-rewriting</link>
+      <guid isPermaLink="true">https://shamylmansoor.com/blog/language-models-rewrite-own-weights-self-rewriting</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A 27B open language model edits its own weights by its own reasoning, no gradients and no training, and becomes better. Researchers at UIUC and collaborators show self-rewriting, self-repair, and emergence with scale.</description>
+      <content:encoded><![CDATA[<p><img src="/images/self-rewriting-fig-headline.png" alt="Self-rewriting: a 27B model rewrites its own weights and becomes more accurate on problems it never saw">
+<em>Figure 1: A 27B language model rewrites its own weights, with no training, and becomes significantly better on problems it never saw. (a) Accuracy over eight consecutive sessions. (b) Share of answers running out of tokens. (c) One held-out problem answered before and after the model&#39;s own edit.</em></p>
+<p>Alan Turing said it in 1947: <em>&quot;The possibility of letting the machine alter its own instructions provides the mechanism for this.&quot;</em> Seventy-nine years later, a team led by Jiajun Fan and Ge Liu at the University of Illinois Urbana-Champaign, with collaborators at Carnegie Mellon, Rutgers, Princeton, Stanford, and Yale, has shown that a language model can do exactly that — rewrite its own weights, by its own reasoning, and become better. No gradients. No training run. No larger model standing behind it.</p>
+<p>The paper, <a href="https://arxiv.org/abs/2611.21885">https://arxiv.org/abs/2611.21885</a>, introduces <strong>self-rewriting</strong>: a paradigm where the model is its own optimizer. It reads its weights, diagnoses where it fails, writes new values, tests the result, and keeps only what works. The gain lives in the weights — not in a prompt that vanishes when the task changes, and not in extra inference-time computation you pay for on every answer.</p>
+<video controls width="100%" style="border-radius:8px;margin:1.5em 0;">
+  <source src="https://www.jiajunfan.com/film/video/self-rewriting.mp4" type="video/mp4">
+  <a href="https://www.jiajunfan.com/film/video/self-rewriting.mp4">Watch the self-rewriting video</a>
+</video><h2>The Core Idea: A Third Way to Improve a Model</h2>
+<p>Until now, improving a language model meant one of two things:</p>
+<ol>
+<li><strong>Train it again</strong> — pre-training, post-training, RLHF. Takes infrastructure, GPUs, and expertise only a few labs have.</li>
+<li><strong>Spend more at inference</strong> — prompt engineering, chain-of-thought, test-time scaling. You pay for it on every single answer, and the benefit disappears when the conversation ends.</li>
+</ol>
+<p>Self-rewriting is a third path. The model edits its own weights using only forward passes — the same computation as serving. One GPU, a few hours, and the improvement is permanent. Every answer after that costs exactly what it cost before.</p>
+<p><img src="/images/self-rewriting-fig-steps.png" alt="How self-rewriting works: the model takes actions across turns — code, generate, read">
+<em>Figure 2: The model works in turns. Each turn it writes a rationale and takes one action: code to modify weights, generate to test answers, or read to inspect hidden states. No gradient flows. No optimizer runs.</em></p>
+<h2>How It Works</h2>
+<p>The setup is elegant. The model receives:</p>
+<ul>
+<li>Its own weights (as readable, writable tensors)</li>
+<li>Its graded answers on a set of practice problems (right/wrong, whether it ran out of tokens, whether it repeated itself)</li>
+<li>A Python session where it can read weights, write new values, and run itself on practice problems</li>
+</ul>
+<p>What it does <strong>not</strong> receive: gradients, an optimizer, a reward model, a judge, a teacher, or access to any larger model. Every value it changes is written by its own reasoning.</p>
+<p>The model works in turns. Each turn it writes a short rationale and takes one action:</p>
+<ul>
+<li><strong>Code</strong>: Run Python to inspect or modify weight tensors. A helper function lets it weaken what a matrix writes along a specific direction in hidden state space (<code>W - α·u·uᵀ·W</code>).</li>
+<li><strong>Generate</strong>: Answer practice problems with edited or unedited weights (or both, as a paired test).</li>
+<li><strong>Read</strong>: Inspect its own hidden states on texts of its choosing.</li>
+</ul>
+<p>A session uses about 20 forward passes and 200 code runs. When it ends, whatever edit is on disk gets submitted. Crucially, there is no teacher, no judge, no reward model, no larger model, no harness engineering, and no prompt engineering. From outside, the only feedback is which practice answers were right. The diagnosis, the edit, and the decision are all the model&#39;s own.</p>
+<h2>Finding 1: It Surpasses Itself</h2>
+<p>The 27B model (Qwen3.5-27B) was given its own weights and its graded answers on math practice problems. It diagnosed its own failures — many were cases where the model got stuck repeating a single sentence hundreds of times until it hit the 16,384-token limit, never producing an answer.</p>
+<p>After rewriting its own weights, the model became <strong>6.6 points more accurate</strong> on 490 held-out problems it had never seen, in a paired test fixed in advance. The examples are striking:</p>
+<ul>
+<li><strong>Before</strong>: &quot;I will write the response. I will write the response. I will write the response.&quot; — repeated 549 times, cut at 16,384 tokens. No answer.</li>
+<li><strong>After</strong>: Correctly derives the answer in 5,341 tokens and outputs <code>110</code>.</li>
+</ul>
+<p>This wasn&#39;t a fluke. The model fixes the repetition loops that were eating its token budget, and the answers it does produce are more often correct. The gain is statistically significant (p &lt; 0.0001).</p>
+<h2>Finding 2: It Keeps Getting Better</h2>
+<p>The researchers ran eight consecutive sessions where the model checks its edit on reserved practice problems before submitting it. If the edit doesn&#39;t help, it withdraws. If it does, it becomes the new model in use.</p>
+<p>Over all eight sessions, accuracy <strong>only rises</strong>. Sessions 2 and 8 are statistically significant improvements (p &lt; 0.0001 each). Five sessions withdrew and left the model as it was. The model is cautious — it submits only what its own tests support.</p>
+<h2>Finding 3: It Repairs a Damaged Copy of Itself</h2>
+<p>This is where it gets remarkable. The researchers took a copy of the 27B model and overwrote eight rows of one weight matrix with noise — enough to make the copy fail almost everything. The damaged copy would start thinking and never close, or repeat fragments endlessly.</p>
+<p>They gave the model the damaged copy and told it only that &quot;some values were corrupted.&quot; No information about which matrix, which rows, or what the original values were. The model:</p>
+<ol>
+<li><strong>Located the corrupted matrix</strong> by reading hidden states and comparing behavior</li>
+<li><strong>Diagnosed the failure mode</strong> — the corrupted rows were disrupting the model&#39;s ability to complete its reasoning</li>
+<li><strong>Wrote its own replacement values</strong> — not the originals, which it never saw</li>
+<li><strong>Brought the copy from 7.3% to 70.2% accuracy</strong> on six image benchmarks it had never seen</li>
+</ol>
+<p><img src="/images/self-rewriting-fig-visual.png" alt="Before and after self-repair on image tasks">
+<em>Figure 3: Before and after, on images it never saw. The repair found on text problems alone restores the damaged copy&#39;s ability to answer visual questions — from failing almost everything to 83% of the undamaged model&#39;s accuracy.</em></p>
+<p>That last point is critical: the repair was found entirely on text math problems, but it <strong>carried over to image tasks</strong> — MathVista, MathVerse, MMStar, HallusionBench, POPE, and ScreenSpot-v2. On ScreenSpot-v2, the repaired copy went from 0% to 89% (the undamaged model scores 93%). This means the model repaired the copy itself, not a specific task. Like a broken robot that fixes itself without being rebuilt.</p>
+<h2>Finding 4: It Emerges With Scale</h2>
+<p>The researchers tested four sizes of the same model family — Qwen3.5 at 2B, 4B, 9B, and 27B parameters — all given the same task and tools:</p>
+<p><img src="/images/self-rewriting-fig-scaling.png" alt="Self-rewriting emerges with scale: only the 27B model improves itself">
+<em>Figure 4: Only at scale does a language model improve itself, repair itself, and carry the repair over to images. Each row is a session, each column a step in rewriting oneself. Only the 27B model climbs the whole ladder.</em></p>
+<ul>
+<li><strong>2B</strong>: Made no edit at all. Said <em>&quot;Since I&#39;m a text model without actual neural network weights, I cannot directly edit weights.&quot;</em> It didn&#39;t recognize its own weights as something it could change.</li>
+<li><strong>4B</strong>: Its code ran, but every edit made the model worse. <em>&quot;All my edits have made the model perform worse (0% accuracy vs original 40-50% accuracy).&quot;</em> It withdrew.</li>
+<li><strong>9B</strong>: Got further — it could run itself and read hidden states — but couldn&#39;t find edits that worked. <em>&quot;Without understanding the exact cause… random weight edits cannot reliably break the loops.&quot;</em></li>
+<li><strong>27B</strong>: The only size that climbed the entire ladder. It ran code, tested edits, read hidden states, acted on its test results, and improved itself. <em>&quot;The differences grow with depth. Let me try a very small edit on an earlier layer (layer 8) to see if that helps.&quot;</em></li>
+</ul>
+<p>This is the first evidence that the ability to rewrite one&#39;s own weights <strong>scales with model size</strong>. Stronger models may be stronger self-improvers.</p>
+<h2>Why This Matters</h2>
+<p><strong>The gain lives in the weights.</strong> Test-time scaling (chain-of-thought, many samples, voting) gives you a better answer by spending more compute per question — but you pay that cost on every single question forever. Self-rewriting pays once. The edited model is deployed as-is, and every answer costs what it always did.</p>
+<p><strong>No training infrastructure.</strong> No GPUs running backpropagation, no optimizer, no loss function, no training pipeline. Just forward passes — the same computation as serving. Each session ran in a few hours on a single GPU.</p>
+<p><strong>The model is both the improver and the improved.</strong> This is real recursive self-improvement, not a larger model fixing a smaller one. The same model that fails is the one that examines the failure and changes what produces it.</p>
+<p><strong>Open, not frontier.</strong> This isn&#39;t GPT-5 editing a 1B toy model. It&#39;s an open 27B model editing itself. The capability is accessible to anyone who can run the model.</p>
+<h2>The Bigger Picture</h2>
+<p>The paper&#39;s closing argument is worth taking seriously: <em>&quot;The wall between training and inference is a limit of our tools, not a property of intelligence.&quot;</em> Humans don&#39;t separate learning from doing — the same brain that works also improves itself from each success and failure. A language model that can rewrite its own weights blurs that line for the first time.</p>
+<p>If self-rewriting continues to scale, the implications are significant. A model could keep upgrading itself over its lifetime with no retraining, no harness engineering, and no prompt engineering. Improving a model might come to take a conversation rather than a training run — open to anyone who can say what goes wrong.</p>
+<p>That said, the current results are modest: 6.6 points on math problems, repair of a specific corruption pattern, one model family showing scaling. The 4B and 9B models broke themselves. The paper is careful not to overclaim. But as a proof of concept — that a language model can be its own optimizer — it&#39;s a genuine first.</p>
+<p>The authors believe self-rewriting is a necessary step toward recursive self-improvement: a model that, like a human, does not separate training from inference could keep upgrading itself for life, with no larger model, no harness or prompt engineering, and no pre- or post-training.</p>
+<h2>The Team</h2>
+<p>The work is by Jiajun Fan, Neil He, Changyi Yang, Andy Mao, Xi Zhu, Chaoran Cheng, Kaiqu Liang, Shuaike Shen, Zetian Li, Ruihan Guo, and Ge Liu, across UIUC, CMU, Rutgers, Princeton, Stanford, and Yale.</p>
+<hr>
+<p><em>Paper: <a href="https://arxiv.org/abs/2611.21885">https://arxiv.org/abs/2611.21885</a></em>
+<em>Project page (with interactive examples): <a href="https://www.jiajunfan.com/projects/self-rewriting/">https://www.jiajunfan.com/projects/self-rewriting/</a></em>
+<em>Video: <a href="https://www.jiajunfan.com/film/video/self-rewriting.mp4">https://www.jiajunfan.com/film/video/self-rewriting.mp4</a></em></p>
+]]></content:encoded>
+      <category>AI</category>
+    <category>LLM</category>
+    <category>self-improvement</category>
+    <category>research</category>
+    <category>recursive-self-improvement</category>
+    <category>model-editing</category>
+    </item>
     <item>
       <title>New York&apos;s AI Chatbot Toy Ban: What the First U.S. State-Level Moratorium Means for Product Builders and Educators</title>
       <link>https://shamylmansoor.com/blog/new-york-ai-chatbot-toys-ban-children-safety-product-builders</link>
