@@ -5,13 +5,161 @@
     <link>https://shamylmansoor.com/blog</link>
     <description>Updates, thoughts, and announcements from Shamyl Bin Mansoor - Co-founder &amp;amp; CTO @ LearnOBots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 04:04:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:03:39 GMT</lastBuildDate>
     <atom:link href="https://shamylmansoor.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://shamylmansoor.com/favicon.svg</url>
       <title>Shamyl Bin Mansoor - Blog</title>
       <link>https://shamylmansoor.com/blog</link>
     </image>
+    <item>
+      <title>Revopoint MIRACO 2: Can AI-Powered 3D Scanning Finally Work for Makers?</title>
+      <link>https://shamylmansoor.com/blog/revopoint-miraco-2-3d-scanner-kickstarter-hobbyist-scanning</link>
+      <guid isPermaLink="true">https://shamylmansoor.com/blog/revopoint-miraco-2-3d-scanner-kickstarter-hobbyist-scanning</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Revopoint&apos;s MIRACO 2 portable 3D scanner raised over $1 million on Kickstarter with six scan modes, AI-assisted scan-to-CAD workflows, and a $1,425 early-bird price. But hobbyist 3D scanning remains frustrating. Here is what the MIRACO 2 actually offers, how it compares to alternatives, and whether 3D scanning is ready for mainstream makers.</description>
+      <content:encoded><![CDATA[<p>3D scanning has been the missing half of the digital fabrication workflow for years. While 3D printers have become affordable, reliable, and capable of multi-material output, turning a physical object into a printable digital model has remained a frustrating, expensive, and often disappointing process. Revopoint&#39;s MIRACO 2, which launched on Kickstarter in late November 2026 and raised over $1 million within days against a $60,000 goal, is the latest attempt to change that. With six scan modes, AI-assisted scan-to-CAD automation, and an early-bird price of $1,425, it promises to bridge the gap between physical and digital for makers, educators, and product teams. But the broader landscape of hobbyist 3D scanning suggests that hardware capability is only part of the problem.</p>
+<h2>In Brief</h2>
+<ul>
+<li>The MIRACO 2 launched on Kickstarter in November 2026, raising over $1 million within days against a $60,000 goal</li>
+<li>Early-bird pricing starts at $1,425 for the 16GB/256GB model; MSRP is $2,299</li>
+<li>Six scan modes span three technologies: blue laser, infrared structured light, and photogrammetric metrology</li>
+<li>Revo Agents, an AI-powered assistant, automates point cloud fusion, scan-to-CAD conversion, and inspection analysis using natural language commands</li>
+<li>The scanner weighs 960 grams, includes a 6-inch 2K AMOLED touchscreen, and captures full-color data with dual RGB cameras</li>
+<li>Scan range spans 10 x 10 x 10 mm up to 5,000 x 5,000 x 5,000 mm with the photogrammetric metrology kit</li>
+<li>The original MIRACO launched in 2024; the MIRACO 2 debuted at Formnext 2026</li>
+</ul>
+<h2>What the MIRACO 2 Actually Is</h2>
+<p>The MIRACO 2 is a portable, all-in-one 3D scanner built around three distinct capture technologies. Unlike single-technology scanners that force users to adapt their workflow to one method, the MIRACO 2 combines blue laser scanning, infrared structured light, and photogrammetric metrology into a single device. The result is six scan modes, each targeting different use cases:</p>
+<p><strong>34-line blue cross laser:</strong> Rapid scanning of larger surfaces, including black, reflective, or metallic workpieces. Captures up to 2.5 million points per second. Works with or without markers.</p>
+<p><strong>15-line blue parallel laser:</strong> Fine detail capture for complex workpieces and close-range scanning.</p>
+<p><strong>Single-line blue laser:</strong> Designed for holes, grooves, recesses, and hard-to-reach areas that multi-line modes cannot access.</p>
+<p><strong>Full-field HD:</strong> Infrared structured light for rapid single-shot scanning with digital zoom for fine features.</p>
+<p><strong>VCSEL Rapid:</strong> High-density infrared dot pattern for marker-free scanning of medium-to-large workpieces. Reaches up to 30 fps in PC mode with a working distance of 300 to 1,000 mm.</p>
+<p><strong>Hybrid HD:</strong> Combines full-field HD and VCSEL projection for high-detail capture with stable tracking. Up to 10 million points per second. Suited for scanning people, complex surfaces, and reflective metals.</p>
+<p>This multi-mode approach addresses one of the fundamental problems in 3D scanning: no single technology works well across all object types, sizes, and materials. A scanner that excels at capturing a detailed figurine may struggle with a glossy mechanical part. The MIRACO 2&#39;s answer is to pack multiple technologies into one device, letting users switch modes based on the object in front of them.</p>
+<p>The scanner also captures full-color data using a dual RGB camera system: a 2 MP near-field camera and a 50 MP far-field camera. It supports outdoor scanning in ambient lighting up to 100,000 lux — roughly the brightness of a sunny day. A 10,000 mAh battery provides approximately three hours of continuous runtime with 65W fast charging.</p>
+<p>Two configurations are available: 16GB RAM with 256GB storage, and 32GB RAM with 512GB storage. The 6-inch 2K AMOLED touchscreen allows standalone scanning, preview, and basic editing. For more processing power, the scanner connects to a PC via WiFi 6 or USB-C 3.0. According to Revopoint, connecting to a GPU-powered PC enables speeds of up to 120 fps in multi-line laser modes and supports physically scaled 3D Gaussian Splatting (3DGS) for XR and digital visualization applications.</p>
+<h2>The Revo Agents AI Layer</h2>
+<p>The most distinctive feature of the MIRACO 2 is not its sensor array but its software. Revopoint has introduced Revo Agents, described by the company as the world&#39;s first agent-powered 3D reality ecosystem. The system automates steps in the scan-to-CAD workflow using natural language commands.</p>
+<p>According to Revopoint, Revo Agents can perform segmentation (identifying and removing unwanted environmental point clouds), model cleaning and editing, point cloud fusion, scan-to-CAD conversion, and scan-to-inspection tolerance analysis. Users describe the task in plain language, and the agent executes it.</p>
+<p>The AI operates with explicit data privacy constraints. It cannot perform actions without user authorization, runs in a local sandbox environment with access limited to a user-designated directory, and transmits only conversational prompts to regional cloud servers — not private user data, according to the company.</p>
+<p>For makers who have struggled with the notoriously tedious post-scan cleanup process — manually aligning point clouds, removing noise, repairing mesh holes — an AI assistant that handles these steps through natural language commands represents a significant workflow shift. Whether Revo Agents performs as advertised in real-world conditions remains to be tested, but the direction is clear: 3D scanning software is moving from manual manipulation toward prompted automation.</p>
+<h2>How the MIRACO 2 Fits the Hobbyist Scanner Landscape</h2>
+<p>The MIRACO 2 does not exist in isolation. The hobbyist 3D scanner market in 2026 spans a range of technologies and price points, and understanding where the MIRACO 2 sits requires looking at alternatives.</p>
+<p>At the budget end, NIR-only scanners like the Revopoint Inspire 2 cost around $400. Creality&#39;s Pika, a compact scanner with both NIR and blue laser capabilities, is priced at $719. The Revopoint MetroX Pro sits at approximately $1,200, and Elegoo&#39;s M1 Ultra is available for pre-order at $1,600. Creality&#39;s Sermoon S1 costs $2,399, and the Sermoon P1 — essentially a Sermoon S1 with an integrated laptop — is $3,500. At the MIRACO 2&#39;s early-bird price of $1,425, it positions itself in the middle of the hobbyist-to-prosumer range, competing directly with the MetroX Pro and the Elegoo M1 Ultra.</p>
+<p>A recent hands-on evaluation by Hackaday&#39;s Maya Posch, published November 24, 2026, provides a grounded perspective on where hobbyist 3D scanning actually stands. Testing both photogrammetry (using a 24 MP Nikon D7200 DSLR with open-source Regard3D software) and structured light scanning (using a Creality Sermoon P1), Posch found that photogrammetry produced usable results with careful planning — 77 photos of an ESP32-S3 development board took a few hours to process on an Intel N100 PC — but structured light scanning proved significantly less intuitive. The scanning software was described as &quot;atrocious&quot; and &quot;completely unintuitive,&quot; with initial attempts producing unusable results.</p>
+<p>This aligns with a broader pattern in 3D scanning: the hardware is increasingly capable, but the software experience and workflow complexity remain the primary barriers to mainstream adoption. The MIRACO 2&#39;s Revo Agents AI layer is, at least in part, a response to this exact problem.</p>
+<table>
+<thead>
+<tr>
+<th>Scanner</th>
+<th>Price (USD)</th>
+<th>Technology</th>
+<th>Key Feature</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Revopoint Inspire 2</td>
+<td>~$400</td>
+<td>NIR only</td>
+<td>Budget entry point</td>
+</tr>
+<tr>
+<td>Creality Pika</td>
+<td>$719</td>
+<td>NIR + blue laser</td>
+<td>Compact, action-camera size</td>
+</tr>
+<tr>
+<td>Revopoint MetroX Pro</td>
+<td>~$1,200</td>
+<td>NIR + blue laser</td>
+<td>PC-bound, precision-focused</td>
+</tr>
+<tr>
+<td>MIRACO 2 (early bird)</td>
+<td>$1,425</td>
+<td>Blue laser + NIR + photogrammetry</td>
+<td>Six modes, AI agent, standalone</td>
+</tr>
+<tr>
+<td>Elegoo M1 Ultra</td>
+<td>~$1,600 (pre-order)</td>
+<td>NIR + blue laser</td>
+<td>New entrant, specs TBD</td>
+</tr>
+<tr>
+<td>MIRACO 2 (MSRP)</td>
+<td>$2,299</td>
+<td>Blue laser + NIR + photogrammetry</td>
+<td>Full retail price</td>
+</tr>
+<tr>
+<td>Creality Sermoon S1</td>
+<td>$2,399</td>
+<td>NIR + blue laser</td>
+<td>PC-bound, professional use</td>
+</tr>
+<tr>
+<td>Creality Sermoon P1</td>
+<td>$3,500</td>
+<td>NIR + blue laser</td>
+<td>Integrated laptop, portable</td>
+</tr>
+</tbody></table>
+<h2>Why 3D Scanning Matters for Digital Fabrication</h2>
+<p>For anyone working in <a href="/blog/opencal-open-source-volumetric-3d-printer-berkeley-formlabs-prusa/">digital fabrication</a> — whether that means 3D printing, CNC machining, or hybrid manufacturing — 3D scanning is the input side of the workflow. A 3D printer can only produce what a slicer can process, and a slicer can only process what a CAD model defines. When the starting point is a physical object rather than a digital design, 3D scanning is the bridge.</p>
+<p>Common use cases include:</p>
+<ul>
+<li><strong>Reverse engineering</strong> parts for which no CAD files exist, particularly in automotive and equipment repair</li>
+<li><strong>Creating replacement parts</strong> by scanning broken components and modifying the mesh for 3D printing</li>
+<li><strong>Quality inspection</strong> comparing manufactured parts against reference geometry</li>
+<li><strong>Digital preservation</strong> of artifacts, prototypes, or hand-sculpted models</li>
+<li><strong>Custom fit</strong> products — orthotics, prosthetics, ergonomic tools — where scanning a body or existing object is the first step</li>
+</ul>
+<p>The scan-to-print workflow is particularly relevant for makers and educators. A student who scans a mechanical part, cleans the mesh, and prints a modified version has completed a full digital fabrication cycle — reverse engineering, CAD modification, and additive manufacturing — that mirrors real industrial processes.</p>
+<h2>For Educators and STEAM Programs</h2>
+<p>For STEAM educators, the MIRACO 2 and similar scanners open teaching possibilities that go beyond what <a href="/blog/creality-mbox-3d-printer-kids-steam-education/">3D printers alone</a> can offer. A scanner in a classroom enables students to work backward from physical objects to digital models, teaching concepts in geometry, spatial reasoning, and digital representation that pure 3D printing does not cover.</p>
+<p>However, the price point matters. At $1,425 early-bird (or $2,299 MSRP), the MIRACO 2 is significantly more expensive than entry-level educational 3D printers. A well-equipped STEAM lab would need to justify the investment against other equipment priorities. For programs focused on product design, engineering, or reverse engineering — rather than basic 3D printing literacy — a scanner at this price point becomes more defensible.</p>
+<p>The AI-assisted workflow is also educationally relevant. If Revo Agents can genuinely simplify the post-scan cleanup process, it reduces the instructional overhead of teaching 3D scanning. Instead of spending hours on mesh repair tutorials, students could focus on the design and engineering decisions that come after scanning.</p>
+<h2>For Product Teams and Founders</h2>
+<p>From a product-building perspective, the MIRACO 2 reflects a broader trend in hardware: bundling multiple technologies into a single device to address workflow fragmentation. Rather than selling a blue laser scanner, a structured light scanner, and a photogrammetry system separately, Revopoint has combined them. This is the same architectural logic that drives <a href="/blog/bambu-lab-p3c-swaptek-7-tool-multimaterial-3d-printer/">multi-tool 3D printers</a> — pack more capability into one platform to reduce the number of devices a user needs.</p>
+<p>For Pakistani technology teams building physical products, a scanner like the MIRACO 2 could compress prototyping cycles. Scanning an existing part, modifying it in CAD, and printing a revised version is a workflow that applies to everything from <a href="/projects/learnosteam/">robotics components</a> to consumer product design. The ability to do this in a single standalone device — without relying on a dedicated scanning studio — is meaningful for teams operating in resource-constrained environments.</p>
+<p>The Revo Agents AI layer also offers a preview of how AI assistance is moving beyond text and code generation into physical-world workflows. If natural language commands can reliably control scan processing, it lowers the expertise barrier for adopting 3D scanning in small teams that cannot afford a dedicated scanning specialist.</p>
+<h2>The Software Problem</h2>
+<p>The MIRACO 2&#39;s hardware specifications are impressive on paper, but the history of 3D scanning suggests that software will determine its real-world success. The Hackaday evaluation published on November 24, 2026 found that structured light scanning software was &quot;atrocious&quot; and &quot;completely unintuitive,&quot; producing unusable results even with a $3,500 scanner. Photogrammetry, while more intuitive, required careful photo planning and hours of processing time.</p>
+<p>This is the gap that Revo Agents aims to fill. If AI can genuinely automate point cloud fusion, mesh cleaning, and scan-to-CAD conversion through natural language commands, it would address the single biggest pain point in hobbyist 3D scanning. But the claim needs independent verification. Revopoint says Revo Agents operates with user authorization and local sandboxing, which suggests the AI is processing prompts in the cloud while keeping scan data local — a reasonable architecture, but one that depends on the quality of the underlying AI models.</p>
+<p>Early reviews of the MIRACO 2 hardware have been positive. YouTuber Mike Martin, who used the scanner to replicate car parts, said the ease of use and scanning speed stood out, and that results in standalone mode were impressive. But these are first-impression reviews, not long-term evaluations under varied conditions.</p>
+<h2>What to Watch Next</h2>
+<ul>
+<li><strong>Independent reviews of Revo Agents.</strong> The AI workflow automation is the MIRACO 2&#39;s differentiator. Whether it works reliably across different object types, materials, and scan qualities will determine whether the scanner is a genuine workflow shift or just another hardware upgrade.</li>
+<li><strong>Kickstarter fulfillment.</strong> The original MIRACO shipped successfully, which provides some confidence. But the MIRACO 2 is more complex — six scan modes, multiple technologies, AI integration. Early-bird units are expected to ship in January 2027.</li>
+<li><strong>Competitive response.</strong> Creality, Elegoo, and other scanner manufacturers are all pushing into the same price band. Whether any of them introduce their own AI-assisted workflows will shape the market.</li>
+<li><strong>Scan-to-print pipeline quality.</strong> For makers, the test is simple: can you scan an object, process it, and print a usable copy without spending hours on mesh repair? That end-to-end pipeline is what matters.</li>
+<li><strong>Educational adoption.</strong> If the MIRACO 2 or similar scanners drop below $1,000, STEAM programs are more likely to adopt them. At $1,425 early-bird, they remain a significant investment.</li>
+</ul>
+<h2>Conclusion</h2>
+<p>The MIRACO 2 is an ambitious attempt to solve two problems at once: the hardware problem of capturing diverse objects across different sizes, materials, and geometries, and the software problem of turning captured data into usable digital models. Its six scan modes and AI-assisted workflow represent a meaningful step toward making 3D scanning accessible to a broader audience. But the history of hobbyist 3D scanning — documented most recently by Hackaday&#39;s November 2026 evaluation — suggests that software, not hardware, has always been the bottleneck. Whether Revo Agents can genuinely bridge that gap is the question that will determine whether the MIRACO 2 is remembered as the scanner that made 3D scanning mainstream, or another capable device held back by its software experience.</p>
+<p><strong>Have you tried 3D scanning for a maker project? What worked, what didn&#39;t, and would you consider a scanner like the MIRACO 2?</strong></p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.voxelmatters.com/miraco-2-portable-3d-scanner-launches-on-kickstarter/">MIRACO 2 portable 3D scanner launches on Kickstarter</a> — VoxelMatters, Tess Boissonneault, November 27, 2026</li>
+<li><a href="https://hackaday.com/2026/11/24/getting-started-with-hobbyist-level-3d-scanning-technologies/">Getting Started With Hobbyist-Level 3D Scanning Technologies</a> — Hackaday, Maya Posch, November 24, 2026</li>
+<li><a href="https://www.kickstarter.com/projects/revopoint/miraco-2">Revopoint MIRACO 2 Kickstarter campaign</a> — Revopoint, November 2026</li>
+<li><a href="https://www.revopoint3d.com/">Revopoint official website</a> — Revopoint 3D Technologies</li>
+<li><a href="/blog/bambu-lab-p3c-swaptek-7-tool-multimaterial-3d-printer/">Bambu Lab P3C: $1,149 Seven-Tool Multi-Material 3D Printer</a> — ShamylMansoor.com, November 26, 2026</li>
+<li><a href="/blog/creality-mbox-3d-printer-kids-steam-education/">Creality mBox: $329 AI 3D Printer for Kids and STEAM Education</a> — ShamylMansoor.com, November 12, 2026</li>
+<li><a href="/blog/opencal-open-source-volumetric-3d-printer-berkeley-formlabs-prusa/">OpenCAL: Open-Source Volumetric 3D Printer from UC Berkeley</a> — ShamylMansoor.com, October 22, 2026</li>
+</ul>
+]]></content:encoded>
+      <category>3d-printing</category>
+    <category>3d-scanning</category>
+    <category>digital-fabrication</category>
+    <category>maker</category>
+    <category>revopoint</category>
+    <category>reverse-engineering</category>
+    </item>
     <item>
       <title>Nigeria&apos;s National EdTech Strategy: What the Largest African Education Digitization Plan Means for Developing Countries</title>
       <link>https://shamylmansoor.com/blog/nigeria-national-edtech-strategy-developing-countries-lessons</link>
