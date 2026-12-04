@@ -78,7 +78,16 @@ const ogImageUrl = ogImage ? (ogImage.startsWith('http') ? ogImage : `${siteOrig
       gtag('config', 'G-S3FH0EJWBM');
     </script>
     
-    {jsonLd && <script type="application/ld+json" set:html={jsonLd} />}
+    <!-- Google Analytics 4 -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-S3FH0EJWBM"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-S3FH0EJWBM');
+    </script>
+    
+    {jsonLd && <script type="application/ld+json" set:html={jsonLd} />}}
   </head>
   <body>
     <GeometricBackground />
