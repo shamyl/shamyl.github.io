@@ -70,12 +70,15 @@ const ogImageUrl = ogImage ? (ogImage.startsWith('http') ? ogImage : `${siteOrig
      async src="//gc.zgo.at/count.js"></script>
 
     <!-- Google Analytics 4 -->
-    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-S3FH0EJWBM"></script>
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-S3FH0EJWBM');
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-S3FH0EJWBM';
+      document.head.appendChild(s);
     </script>
     
     {jsonLd && <script type="application/ld+json" set:html={jsonLd} />}}
