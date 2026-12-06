@@ -100,7 +100,7 @@ NASA's decision to test docking in Earth orbit before attempting a lunar landing
 
  docking is one of the hardest things spacecraft do. It requires precise orbital mechanics, real-time navigation, autonomous guidance systems, and mechanical interfaces that must work perfectly every time. Pakistan's SUPARCO and its emerging space partnerships would benefit from studying how NASA sequences these capabilities — testing each link in the chain independently before combining them.
 
-For educators and STEAM programs, the Artemis III mission is an excellent teaching case. The mission involves orbital mechanics, systems engineering, risk management, international collaboration (ESA provides the service module and a crew member), and commercial partnership (SpaceX and Blue Origin provide landers). These are not abstract concepts — they are the same engineering challenges that students encounter when building [robotics platforms](/projects/robosim/) or programming autonomous systems, just at a different scale.
+For educators and STEAM programs, the Artemis III mission is an excellent teaching case. The mission involves orbital mechanics, systems engineering, risk management, international collaboration (ESA provides the service module and a crew member), and commercial partnership (SpaceX and Blue Origin provide landers). These are not abstract concepts — they are the same engineering challenges that students encounter when building [robotics platforms like RoboSim](/work/robosim/) or programming autonomous systems, just at a different scale.
 
 ## Product Builder's Perspective
 
