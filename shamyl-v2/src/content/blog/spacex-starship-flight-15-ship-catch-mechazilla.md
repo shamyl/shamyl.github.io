@@ -111,10 +111,9 @@ For engineers, educators, and founders watching from Pakistan and across the eme
 ---
 
 **Sources:**
-- [Wikipedia: Starship flight 15](https://en.wikipedia.org/wiki/Starship_flight_15) — compiled from primary sources including SpaceX mission updates, Jonathan McDowell's orbital tracking, CBS News, CNN, NASASpaceflight.com, and Reuters reporting
+- [Wikipedia: Starship flight 15](https://en.wikipedia.org/wiki/Starship_flight_15) — compiled from primary sources including SpaceX mission updates, Jonathan McDowell's orbital tracking, and reporting by CBS News, CNN, NASASpaceflight.com, and Reuters
 - [SpaceX official Flight 15 mission page](https://www.spacex.com/launches/starship-flight-15)
-- [CBS News: SpaceX pulls off dramatic midair catch of Starship rocket after fiery plunge from orbit](https://www.cbsnews.com/news/spacex-starship-rocket-catch-mechazilla-flight-15/) (William Harwood, November 14, 2026)
-- [Space.com: SpaceX will attempt 1st-ever double Starship rocket catch on next test launch](https://www.space.com/spacex-starship-double-catch-flight-15) (Mike Wall, October 21, 2026)
-- [NASASpaceFlight.com: Starship Flight 15: Ship 42 orbital, Booster diverts to ocean](https://www.nasaspaceflight.com/2026/11/starship-flight-15/) (Ryan Weber, November 13, 2026)
+- [CBS News: SpaceX catches Starship rocket after plunge from orbit](https://www.cbsnews.com/news/spacex-catch-starship-rocket/) (William Harwood, November 14, 2026)
+- [Space.com: SpaceX will attempt 1st-ever double Starship rocket catch on next test launch](https://www.space.com/space-exploration/launches-spacecraft/spacex-will-attempt-1st-ever-double-starship-rocket-catch-on-next-test-launch-a-profound-technology-milestone-elon-musk-says) (Mike Wall, October 21, 2026)
 - [SpaceX on X: "Mechazilla catches Starship!"](https://x.com/SpaceX/status/2121412618514739506) (November 14, 2026)
 - [Reuters: SpaceX's Starship makes orbital debut deploying Starlinks](https://www.reuters.com/business/media-telecom/spacexs-starship-launches-14th-flight-first-headed-orbit-2026-09-28/) (Joey Roulette and Steve Nesius, September 28, 2026)
