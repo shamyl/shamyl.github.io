@@ -53,7 +53,7 @@ It is important to note what these proposals are and what they are not. They are
 
 The proposal does not exist in isolation. On November 30, 2026, China announced export controls on humanoid robots and related technology, including components and software, as reported by [CNBC](https://www.cnbc.com/2026/11/30/china-restricts-exports-of-humanoid-robots-and-underlying-tech.html) and Reuters. The export controls target legged robots and key components such as actuators, sensors, and control systems. Unitree Robotics, one of China's leading robot manufacturers and a named participant in the standards drafting process, saw its shares drop following the announcement.
 
-The combination of export controls and domestic standards represents a coordinated strategy: China is simultaneously restricting what its robotics companies can sell abroad and defining the safety and ethical rules for robots sold domestically. This is the kind of comprehensive regulatory framework that the United States and European Union have discussed but not yet implemented at the same level of specificity.
+The combination of export controls and domestic standards represents a coordinated strategy: China is simultaneously restricting what its robotics companies can sell abroad and defining the safety and ethical rules for robots sold domestically. This is the kind of comprehensive regulatory framework that the United States and European Union have discussed but not yet implemented at the same level of specificity. Reuters reported that Unitree Robotics' shares dropped following the export control announcement.
 
 The regulatory push comes amid rapid growth in China's humanoid robotics sector. According to Counterpoint Research, global humanoid robot shipments exceeded 16,000 units in Q3 2026, with Chinese manufacturers accounting for a significant share. XPENG's IRON humanoid robot began walking off an automated production line in September 2026, and companies including UBTECH, AgiBot, and Unitree are actively deploying robots in commercial and consumer settings. The market is moving faster than regulation in most countries — China is attempting to close that gap before problems arise rather than after.
 
@@ -117,8 +117,8 @@ The unique identification code requirement is interesting. It amounts to a seria
 ## Sources
 
 - AI Insider, "China Proposes Mandatory Humanoid Robot Standards, Including Emotional Safeguards," December 4, 2026 — https://theaiinsider.tech/2026/12/04/china-proposes-mandatory-humanoid-robot-standards-including-emotional-safeguards/
-- CNBC, "China restricts exports of humanoid robots — and underlying tech," November 30, 2026 — https://www.cnbc.com/2026/11/30/china-restricts-exports-of-humanoid-robots-and-underlying-tech.html
-- Reuters, "China imposes export controls on certain robots, Unitree shares plunge," November 30, 2026 — https://www.reuters.com/technology/china-imposes-export-controls-certain-robots-unitree-shares-plunge-2026-11-30/
+- Reuters, "China imposes export controls on certain robots, Unitree shares plunge," November 30, 2026
+- CNBC, "China restricts exports of humanoid robots — and underlying tech," November 30, 2026
 - Counterpoint Research, "Global Humanoid Robot Shipments Top 16,000 Units in Q3 2026," December 3, 2026 — https://counterpointresearch.com/insight/global-humanoid-robot-shipments-top-16000-units-in-q3-2026/
 - Xinhua, reporting on MIIT proposed standard-development projects, December 2026 (as cited by AI Insider)
 - South China Morning Post, "US lawmakers, experts warn China holds lead in 'physical AI' robotics arms race," December 10, 2026 — https://www.scmp.com/
