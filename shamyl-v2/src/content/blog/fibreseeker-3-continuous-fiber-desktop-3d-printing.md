@@ -66,7 +66,7 @@ FibreSeek identifies several application areas where the FibreSeeker 3's combina
 
 ## What This Means for Makers and Product Teams in Pakistan
 
-For Pakistani makers, the FibreSeeker 3 presents both an opportunity and a set of practical challenges. The $2,999 price point, while affordable by continuous fiber standards, still places it above the budget of most individual hobbyists in Pakistan. However, for product teams, university labs, and maker spaces — particularly those already invested in [STEAM education infrastructure](/projects/learnosteam/) — it represents a genuine capability upgrade.
+For Pakistani makers, the FibreSeeker 3 presents both an opportunity and a set of practical challenges. The $2,999 price point, while affordable by continuous fiber standards, still places it above the budget of most individual hobbyists in Pakistan. However, for product teams, university labs, and maker spaces — particularly those already invested in [STEAM education infrastructure](/work/learnosteam/) — it represents a genuine capability upgrade.
 
 The implications are most interesting for robotics and hardware product development. Pakistani teams building drones, robotic platforms, or custom hardware often face a choice between standard FFF printing (fast and cheap but limited in strength) and CNC machining of aluminum (strong but expensive and time-consuming). Continuous fiber 3D printing offers a third path: parts that are strong enough for structural use, light enough for airborne applications, and produced on a desktop machine without specialized machining skills.
 
