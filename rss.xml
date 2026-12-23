@@ -5,7 +5,7 @@
     <link>https://shamylmansoor.com/blog</link>
     <description>Updates, thoughts, and announcements from Shamyl Bin Mansoor - Co-founder &amp;amp; CTO @ LearnOBots</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:50:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:58:18 GMT</lastBuildDate>
     <atom:link href="https://shamylmansoor.com/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://shamylmansoor.com/favicon.svg</url>
@@ -106,6 +106,92 @@
     <category>EdTech</category>
     <category>Khanmigo</category>
     <category>education research</category>
+    <category>product-building</category>
+    </item>
+    <item>
+      <title>When AI Writes Your DLC: What the Crusader Kings 3 Silk &amp; Silver Controversy Reveals About Generative AI in Game Development</title>
+      <link>https://shamylmansoor.com/blog/crusader-kings-3-silk-silver-ai-controversy-paradox</link>
+      <guid isPermaLink="true">https://shamylmansoor.com/blog/crusader-kings-3-silk-silver-ai-controversy-paradox</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Paradox Interactive shipped AI-generated event text in the Crusader Kings 3 Silk &amp; Silver DLC without disclosing it, triggering review bombing and mod developer protests. The controversy offers a case study in what happens when AI tools move from support to shipped content without adequate quality control.</description>
+      <content:encoded><![CDATA[<p>When Paradox Interactive released the Silk &amp; Silver expansion for Crusader Kings 3 on November 17, 2026, players quickly noticed that something was wrong with the in-game event text. Dialogue felt generic, repetitive, and oddly structured — hallmarks of large language model output. After days of community pressure, Paradox confirmed that generative AI had been used to produce significant amounts of the DLC&#39;s event content. The backlash was immediate: Steam reviews for the DLC dropped to overwhelmingly negative, mod developers threatened to abandon the game, and Paradox&#39;s own employees reportedly told management that AI use had become mandatory. The episode is now one of the most visible case studies in what happens when AI tools move from supporting development to generating shipped player-facing content without adequate quality control.</p>
+<h2>In Brief</h2>
+<ul>
+<li>Paradox released the Silk &amp; Silver DLC for Crusader Kings 3 on November 17, 2026, at $21.99 on Steam</li>
+<li>Players identified AI-generated event text, which the studio later confirmed</li>
+<li>The DLC&#39;s Steam reviews are 11% positive in the last 30 days (1,565 reviews), with 17% positive overall (1,624 reviews) — an &quot;Overwhelmingly Negative&quot; rating</li>
+<li>The base game&#39;s recent reviews dropped to 32% positive (4,646 reviews in 30 days), compared to 84% positive across all 54,191 lifetime reviews</li>
+<li>Game director Alexander Oltner apologized but framed the issue as quality control failure, not a tooling problem</li>
+<li>Paradox Development Studios head Thomas Johansson doubled down on AI use while promising Steam AI disclosures going forward</li>
+<li>Mod teams including Elder Kings and A Game of Thrones announced they would not support the DLC or future patches</li>
+<li>Polygon reported on December 18, 2026 that Paradox had made AI use mandatory for employees, with a slide stating the company would no longer accept &quot;opting out, waiting it out, hoping AI goes away&quot;</li>
+</ul>
+<h2>What Actually Happened</h2>
+<p>The Silk &amp; Silver expansion, released on November 17, 2026, added a new merchant government type, trading mechanics, and content centered on the Silk Road. According to the DLC&#39;s Steam page, it was developed by Paradox Development Studio, the internal team behind the Crusader Kings series.</p>
+<p>Shortly after launch, players began posting screenshots of event text that exhibited characteristics typical of AI-generated writing: repetitive sentence structures, generic descriptions, and a tonal flatness inconsistent with the handcrafted narrative events that Crusader Kings 3 is known for. The game&#39;s event system — where randomized narrative vignettes present the player with choices that affect their character&#39;s story — is one of the franchise&#39;s core appeals. When that content feels machine-generated, it undermines the game&#39;s central promise.</p>
+<p>Community pressure built across the Paradox forums, Reddit, and Steam reviews. On December 10, 2026, Paradox published the first of what would become multiple statements on the DLC&#39;s Steam announcements page. Game director Alexander Oltner acknowledged that event content in Silk &amp; Silver was &quot;well below our quality standards&quot; and promised rewrites. A more detailed statement followed on December 15, 2026, in which Oltner explained that AI tools had been used during content authoring and that quality control processes had not been followed.</p>
+<p>According to Polygon&#39;s reporting on December 22, 2026, Oltner argued that the problem was not the use of AI tools itself, but the failure to properly review and refine the output. He did not commit to reducing AI usage in future content.</p>
+<p>A few days later, Thomas Johansson, head of Paradox Development Studios, released a separate statement acknowledging that bad content had shipped due to AI, but reaffirming the studio&#39;s commitment to using generative AI. He promised that Paradox would include Steam AI disclosures going forward. However, as Polygon noted, Paradox had already sold the DLC on Steam without disclosing its AI-generated content — the AI disclosure now visible on the Steam page was added after the controversy.</p>
+<p>The Steam AI Generated Content Disclosure on the Silk &amp; Silver page reads: &quot;AI tools were used to support the development of this game. In all such cases, the final results reflect the creative vision and craft of our developers.&quot;</p>
+<h2>How Paradox Actually Uses AI</h2>
+<p>The December 15 statement on the DLC&#39;s Steam page provided unusual transparency about how AI is used across Paradox Development Studio&#39;s workflows. The breakdown by discipline is worth examining because it reveals the spectrum between widely accepted and highly controversial AI use:</p>
+<p><strong>Programming:</strong> AI coding tools are used for code analysis, refactoring, and generation. The studio reports that these tools are &quot;at least partially used for most aspects of our programming tasks,&quot; including investigating code paths and connecting them to Git history. All code still goes through peer review. The statement notes that faster code generation has enabled fixes and refactors that were previously considered too time-consuming.</p>
+<p><strong>UX:</strong> The UX team uses AI to add temporary code support for UI prototypes, allowing designers to build functional greybox interfaces before handing off to programmers. This reduces handoff cycles and enables earlier playtesting.</p>
+<p><strong>Art:</strong> AI has been used since 2024 to create synthetic reference photos for lighting, posture, and detail. A small percentage of art assets include AI-generated elements used as collage material. Artists also use AI coding agents to build custom tools like Photoshop and Blender plugins.</p>
+<p><strong>QA:</strong> AI helps manage bug databases — finding duplicates, tracing related issues, and understanding root causes. QA has built tools, including a &quot;Currency Tracker&quot; that visualizes in-game economic behavior, helping produce more actionable bug reports.</p>
+<p><strong>Design:</strong> AI is used for scripting support, enabling faster prototyping and playtesting. It also handles repetitive mass-content tasks like database work and content audits.</p>
+<p><strong>Production:</strong> AI tools collate project data into readable formats. Machine translation is used for early localization passes, with human translators reviewing all strings.</p>
+<p><strong>Writing:</strong> This is where the controversy lies. The statement acknowledges that AI was used to generate event text — the player-facing narrative content that is central to the Crusader Kings 3 experience. Oltner, who has written &quot;hundreds if not thousands of events&quot; over his decade with the franchise, admitted that the AI-generated content was not subjected to adequate review.</p>
+<p>The distinction matters. Using AI for code analysis, bug tracking, or prototyping workflows is broadly accepted in software development. Using AI to generate the creative text that players pay to experience — and shipping it without disclosure or proper review — is where the studio crossed a line that its audience was not willing to accept.</p>
+<h2>The Community Response</h2>
+<p>The reaction from Crusader Kings 3&#39;s community has been severe and multifaceted.</p>
+<p><strong>Steam reviews:</strong> The base game&#39;s recent reviews dropped to 32% positive (4,646 reviews in the last 30 days), compared to 84% positive across all 54,191 lifetime reviews. The Silk &amp; Silver DLC fared worse: 11% positive in the last 30 days (1,565 reviews), with 17% positive overall (1,624 reviews). Steam classifies this as &quot;Overwhelmingly Negative.&quot;</p>
+<p><strong>Mod developers:</strong> Several major mod teams responded with protests. The team behind A Game of Thrones, one of the most popular CK3 mods, stated they would maintain their existing policy of not using AI in mod development. The Elder Kings team, which creates an Elder Scrolls-inspired total conversion, went further — announcing they would not release new versions compatible with the game&#39;s future patches. In a statement, the Elder Kings team wrote: &quot;Continuing to compatch to sloptent written by Claude, reviewed by Claude, and shipped by Claude is a genuine nightmare scenario when we want to focus on creating and improving content in the mod.&quot; The specific reference to Claude, Anthropic&#39;s AI assistant, suggests the modders identified the tool used to generate the shipped content.</p>
+<p><strong>Employee reports:</strong> According to Polygon&#39;s reporting on December 18, 2026, a recent company presentation at Paradox included a slide stating that the company would no longer accept: &quot;Opting out. Waiting it out. Hoping AI goes away. Choosing not to build the skill.&quot; The report, originally published by Vertical Slice, claimed that Paradox had told employees that &quot;refusing has consequences.&quot; Serge de Gosson de Varennes, VP of Data, Analytics &amp; AI at Paradox Interactive, responded that the quote lacked context and that building AI skills was now a work expectation, not a threat.</p>
+<h2>Why This Matters</h2>
+<p>The Silk &amp; Silver controversy matters beyond Crusader Kings 3 for several reasons:</p>
+<p><strong>Disclosure versus transparency.</strong> Steam introduced AI content disclosure requirements in early 2024, requiring developers to declare any AI-generated content in their games. Paradox added the disclosure to the DLC&#39;s Steam page only after the community identified the AI-generated text. The studio sold the product for nearly a month without disclosure. This raises a question that regulators and platforms will increasingly face: what constitutes meaningful disclosure, and who enforces it?</p>
+<p><strong>Tool versus output.</strong> Paradox&#39;s statements consistently frame the issue as a quality control problem rather than a tooling problem. This framing implies that with better review processes, AI-generated content would be acceptable. Many players and modders disagree — they argue that AI-generated narrative content is fundamentally inferior because it lacks the intentionality, cultural awareness, and creative judgment that human writers bring. This is not a quality control debate; it is a debate about what kinds of creative work should be automated.</p>
+<p><strong>The productivity trap.</strong> The Polygon report about mandatory AI use at Paradox reveals a pattern that extends beyond one studio. When AI adoption becomes a corporate mandate rather than a team decision, the pressure to use AI tools can override individual judgment about when they are appropriate. For product teams, this is a cautionary tale about the difference between enabling AI use and requiring it.</p>
+<p><strong>Community trust as a moat.</strong> Crusader Kings 3 has built one of the most dedicated strategy game communities in the industry. The mod ecosystem — from A Game of Thrones to Elder Kings — extends the game&#39;s lifespan and value far beyond what Paradox alone produces. When that community loses trust in the studio&#39;s content quality, the damage compounds. Modders who stop updating their mods reduce the game&#39;s value. Players who review-bomb the base game discourage new purchases. The community is not just an audience; it is infrastructure.</p>
+<h2>What the Data Says About AI in Game Development</h2>
+<p>The Crusader Kings 3 controversy aligns with broader industry data. According to the <a href="https://shamylmansoor.com/blog/generative-ai-game-development-gdc-survey-2026/">2026 GDC State of the Game Industry survey</a>, 40% of game industry professionals use generative AI tools, but only 6% use them for player-facing content. The most common use cases are research and brainstorming (73% of AI users), not generating shipped content. Meanwhile, 52% of industry professionals believe generative AI is having a negative impact on the industry — up from 30% the prior year.</p>
+<p>Paradox&#39;s own AI usage breakdown largely fits this pattern: AI for code analysis, bug tracking, and prototyping is uncontroversial and widely practiced. The controversy is specifically about AI generating the creative text that players pay for — the 6% use case that the GDC survey shows most developers avoid.</p>
+<p>Five days before the Silk &amp; Silver DLC launched, game worker unions from Ireland, Spain, and Milan published a <a href="https://shamylmansoor.com/blog/unreal-engine-6-blueprints-removed-verse-ai-game-development/">joint manifesto</a> warning that generative AI &quot;is currently harming the games industry, its workers and the games they produce.&quot; The manifesto argued that AI creates unrealistic pressure on timescales and enables employers to abdicate responsibility for creative decisions. The CK3 controversy illustrates exactly these concerns.</p>
+<h2>What This Means for Product Teams and Educators</h2>
+<p>For product builders, the Crusader Kings 3 episode offers several practical lessons:</p>
+<p><strong>Separate internal tools from shipped output.</strong> Using AI for code refactoring, bug analysis, or prototyping is categorically different from using AI to generate the product that customers receive. Teams that conflate these two use cases risk the kind of backlash Paradox experienced. A useful internal heuristic: if the customer can see it, read it, or hear it, a human should have written it — or at minimum, reviewed it so thoroughly that the AI&#39;s contribution is indistinguishable.</p>
+<p><strong>Disclosure is not optional.</strong> Even if platform requirements feel like bureaucracy, failing to disclose AI-generated content erodes trust in ways that are far more expensive than compliance. Paradox&#39;s post-controversy disclosure looked like damage control, not transparency.</p>
+<p><strong>Mandates backfire.</strong> When <a href="https://shamylmansoor.com/blog/ai-coding-agent-hidden-costs-vibe-tax/">AI coding tools become mandatory</a> rather than optional, teams lose the ability to exercise judgment about when tools help and when they hurt. The <a href="https://shamylmansoor.com/blog/ai-coding-tools-developer-skill-atrophy/">risk of developer skill atrophy</a> is real, but the more immediate risk is shipping work that no one on the team can fully stand behind.</p>
+<p>For STEAM educators, the controversy is a teachable moment. Students learning game development — whether in <a href="https://shamylmansoor.com/blog/godot-game-engine-steam-education/">Godot</a>, Unreal, or any other engine — need to understand that AI tools can support their workflow without replacing the creative judgment that makes their work worth sharing. The difference between using AI to debug a script and using AI to write your game&#39;s story is the difference between a calculator and a ghostwriter.</p>
+<h2>What to Watch Next</h2>
+<ul>
+<li>Whether Paradox rewrites the AI-generated content in Silk &amp; Silver to a standard the community accepts, and whether that restores review scores</li>
+<li>Whether other studios reconsider shipping AI-generated narrative content in the wake of this backlash</li>
+<li>How Steam and other platforms enforce AI disclosure requirements — currently, disclosure appears to be self-reported, with no verification mechanism</li>
+<li>Whether the modding community&#39;s protest spreads to other Paradox titles or other studios</li>
+<li>Whether regulatory bodies in the EU or UK treat non-disclosure of AI-generated content as a consumer protection issue</li>
+</ul>
+<h2>Product Builder&#39;s Perspective</h2>
+<p>From a product-building perspective, the most striking aspect of this controversy is not that AI was used — it is that no one in the production chain stopped the content from shipping. Paradox&#39;s own statement acknowledges that quality control processes existed but were not followed. That is not a technology problem. It is an organizational problem.</p>
+<p>When teams scale, the gap between the people who set policies and the people who execute them widens. AI tools accelerate production, but they also accelerate the rate at which under-reviewed content can reach customers. If your review processes were designed for human-authored content at human production speeds, they may not be adequate for AI-assisted production at machine speeds.</p>
+<p>The lesson is not that AI should be banned from creative workflows. The lesson is that adopting AI tools without simultaneously upgrading quality control, disclosure practices, and community communication is a recipe for exactly this kind of failure. The technology moved faster than the processes, and the community noticed.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://store.steampowered.com/app/4232910/Crusader_Kings_III_Silk__Silver/">Crusader Kings 3: Silk &amp; Silver DLC on Steam</a> — DLC page with AI disclosure, review data, and pricing</li>
+<li><a href="https://store.steampowered.com/app/1158310/Crusader_Kings_III/">Crusader Kings 3 on Steam</a> — Base game page with review data</li>
+<li><a href="https://www.polygon.com/crusader-kings-3-ai-use-dlc-fan-outcry/">Polygon: &quot;Crusader Kings 3 fans in open revolt as studio embraces AI&quot;</a> — Published December 22, 2026</li>
+<li><a href="https://www.polygon.com/paradox-interactive-ai-use-mandatory/">Polygon: &quot;Crusader Kings studio reportedly makes AI use mandatory for employees&quot;</a> — Published December 18, 2026</li>
+<li><a href="https://store.steampowered.com/news/app/1158310/view/562549970963530218">Paradox Development Studio statement on Silk &amp; Silver and AI usage</a> — Steam announcement, December 15, 2026</li>
+<li><a href="https://www.gamedeveloper.com/production/europe-s-game-worker-unions-publish-a-manifesto-warning-against-unchecked-ai-usage">Game Developer: &quot;European Game Worker unions publish manifesto warning against unchecked AI usage&quot;</a> — Published November 17, 2026</li>
+<li><a href="https://www.gamedeveloper.com/business/generative-ai-game-development-gdc-survey-2026">2026 GDC State of the Game Industry report analysis</a> — Game Developer, November 12, 2026</li>
+</ul>
+]]></content:encoded>
+      <category>game-development</category>
+    <category>generative-AI</category>
+    <category>Crusader-Kings-3</category>
+    <category>Paradox-Interactive</category>
+    <category>AI-disclosure</category>
     <category>product-building</category>
     </item>
     <item>
