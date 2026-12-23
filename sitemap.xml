@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://shamylmansoor.com/blog/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -29,6 +29,16 @@
     <loc>https://shamylmansoor.com/consulting/</loc>
     
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shamylmansoor.com/blog/fcc-ban-foreign-humanoid-robots-us-china-national-security/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://shamylmansoor.com/blog/metr-anthropic-agent-control-assessment-rogue-internal-deployments/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://shamylmansoor.com/blog/fibreseeker-3-continuous-fiber-desktop-3d-printing/</loc>
